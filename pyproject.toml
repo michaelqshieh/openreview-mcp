@@ -1,0 +1,20 @@
+[project]
+name = "openreview-mcp"
+version = "0.1.0"
+description = "MCP server for OpenReview — conference reviewer and area chair workflows"
+requires-python = ">=3.10"
+dependencies = [
+    "openreview-py>=1.40.0",
+    "mcp>=1.26.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
